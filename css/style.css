@@ -1,0 +1,115 @@
+/* ===============================
+   🌐 GENEL SAYFA STİLİ
+   =============================== */
+body {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background-color: #f8f9fa; /* Açık gri zemin */
+  color: #212529; /* Bootstrap metin rengi */
+  line-height: 1.6;
+}
+
+/* ===============================
+   🔝 NAVBAR STİLİ
+   =============================== */
+.navbar {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.navbar-brand:hover {
+  color: #ffc107 !important; /* Altın ton vurgusu */
+}
+
+.nav-link {
+  color: #f8f9fa !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* ===============================
+   🎯 JUMBOTRON BÖLÜMÜ
+   =============================== */
+section.bg-secondary {
+  background: linear-gradient(120deg, #343a40, #495057);
+  color: #fff;
+  padding: 80px 0;
+}
+
+section.bg-secondary h1 {
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+section.bg-secondary p {
+  max-width: 600px;
+  margin: 10px auto 0;
+}
+
+/* ===============================
+   📰 BLOG CARD STİLİ
+   =============================== */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-weight: 600;
+  color: #212529;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Card footer */
+.card-footer {
+  background-color: #fff;
+  border-top: 1px solid #dee2e6;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+/* ===============================
+   📱 RESPONSIVE DÜZENLER
+   =============================== */
+@media (max-width: 768px) {
+  section.bg-secondary {
+    padding: 60px 20px;
+  }
+  .card {
+    margin-bottom: 20px;
+  }
+}
+
+/* ===============================
+   ⚓ FOOTER
+   =============================== */
+footer {
+  background-color: #212529;
+  color: #f8f9fa;
+  font-size: 0.9rem;
+  padding: 20px 0;
+  letter-spacing: 0.5px;
+}
+
+footer p {
+  margin: 0;
+  opacity: 0.8;
+}
